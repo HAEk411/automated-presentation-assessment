@@ -1,0 +1,1499 @@
+{
+  "schema_version": 1,
+  "created_at": "2026-11-14T20:43:26+00:00",
+  "source_video": "initial_video.mp4",
+  "source_slides": "OCR_Presentation.pdf",
+  "provider": "groq:openai/gpt-oss-120b",
+  "duration_seconds": 60.046815232,
+  "transcript": {
+    "text": "Inside a factory, every movement matters. The position of machines affects travel distance. It creates congestion and affects flow. It finds better practical alternatives. First, the system observes the real factory. Computer vision detects, tracks their movement, and maps it into factory coordinates. Instead of pixels, it builds structured information. One AI model should not be responsible for every decision. Our system uses specialized agents. Coordinated by Landgraf, one agent understands the factory. Another analyzes material. Now the system turns the factory into an optimization problem. It tests many possible arrangements, rejects layouts that break hard constraints, and scores the feasible alternatives, and balance trade-offs. A better layout is not enough. We must see how it behaves. 30% more demand creates a bottleneck. The proposed layout fixes it. The result is not just a new drawing. It is a decision backed by evidence. The system compares layout alternatives. It shows improvement, explaining the trade-offs. Lay out decisions with data and AI.",
+    "duration": 60.046815232,
+    "segments": [
+      {
+        "id": "seg_0",
+        "text": "Inside a factory, every movement matters.",
+        "start": 0.0,
+        "end": 2.44
+      },
+      {
+        "id": "seg_1",
+        "text": "The position of machines affects travel distance.",
+        "start": 2.96,
+        "end": 5.1
+      },
+      {
+        "id": "seg_2",
+        "text": "It creates congestion and affects flow.",
+        "start": 5.3599997,
+        "end": 7.24
+      },
+      {
+        "id": "seg_3",
+        "text": "It finds better practical alternatives.",
+        "start": 7.98,
+        "end": 9.84
+      },
+      {
+        "id": "seg_4",
+        "text": "First, the system observes the real factory.",
+        "start": 10.88,
+        "end": 13.139999
+      },
+      {
+        "id": "seg_5",
+        "text": "Computer vision detects, tracks their movement, and maps it into factory coordinates.",
+        "start": 13.54,
+        "end": 17.38
+      },
+      {
+        "id": "seg_6",
+        "text": "Instead of pixels, it builds structured information.",
+        "start": 17.619999,
+        "end": 19.8
+      },
+      {
+        "id": "seg_7",
+        "text": "One AI model should not be responsible for every decision.",
+        "start": 20.119999,
+        "end": 22.859999
+      },
+      {
+        "id": "seg_8",
+        "text": "Our system uses specialized agents.",
+        "start": 23.5,
+        "end": 25.22
+      },
+      {
+        "id": "seg_9",
+        "text": "Coordinated by Landgraf, one agent understands the factory.",
+        "start": 25.66,
+        "end": 28.439999
+      },
+      {
+        "id": "seg_10",
+        "text": "Another analyzes material. Now the system turns the factory into an optimization problem.",
+        "start": 28.439999,
+        "end": 32.98
+      },
+      {
+        "id": "seg_11",
+        "text": "It tests many possible arrangements, rejects layouts that break hard constraints,",
+        "start": 33.26,
+        "end": 36.76
+      },
+      {
+        "id": "seg_12",
+        "text": "and scores the feasible alternatives, and balance trade-offs.",
+        "start": 37.1,
+        "end": 39.84
+      },
+      {
+        "id": "seg_13",
+        "text": "A better layout is not enough. We must see how it behaves.",
+        "start": 40.199997,
+        "end": 43.859997
+      },
+      {
+        "id": "seg_14",
+        "text": "30% more demand creates a bottleneck. The proposed layout fixes it.",
+        "start": 44.719997,
+        "end": 49.48
+      },
+      {
+        "id": "seg_15",
+        "text": "The result is not just a new drawing. It is a decision backed by evidence.",
+        "start": 50.079998,
+        "end": 53.879997
+      },
+      {
+        "id": "seg_16",
+        "text": "The system compares layout alternatives. It shows improvement, explaining the trade-offs.",
+        "start": 54.16,
+        "end": 57.94
+      },
+      {
+        "id": "seg_17",
+        "text": "Lay out decisions with data and AI.",
+        "start": 57.94,
+        "end": 59.84
+      }
+    ],
+    "words": [
+      {
+        "text": "Inside",
+        "start": 0.14,
+        "end": 0.44
+      },
+      {
+        "text": "a",
+        "start": 0.44,
+        "end": 0.64
+      },
+      {
+        "text": "factory,",
+        "start": 0.64,
+        "end": 1.46
+      },
+      {
+        "text": "every",
+        "start": 1.46,
+        "end": 1.58
+      },
+      {
+        "text": "movement",
+        "start": 1.58,
+        "end": 1.92
+      },
+      {
+        "text": "matters.",
+        "start": 1.92,
+        "end": 2.38
+      },
+      {
+        "text": "The",
+        "start": 2.9,
+        "end": 3.02
+      },
+      {
+        "text": "position",
+        "start": 3.02,
+        "end": 3.32
+      },
+      {
+        "text": "of",
+        "start": 3.32,
+        "end": 3.54
+      },
+      {
+        "text": "machines",
+        "start": 3.54,
+        "end": 3.84
+      },
+      {
+        "text": "affects",
+        "start": 3.84,
+        "end": 4.22
+      },
+      {
+        "text": "travel",
+        "start": 4.22,
+        "end": 4.62
+      },
+      {
+        "text": "distance.",
+        "start": 4.62,
+        "end": 5.0
+      },
+      {
+        "text": "It",
+        "start": 5.2,
+        "end": 5.38
+      },
+      {
+        "text": "creates",
+        "start": 5.38,
+        "end": 5.7
+      },
+      {
+        "text": "congestion",
+        "start": 5.7,
+        "end": 6.14
+      },
+      {
+        "text": "and",
+        "start": 6.14,
+        "end": 6.54
+      },
+      {
+        "text": "affects",
+        "start": 6.54,
+        "end": 6.82
+      },
+      {
+        "text": "flow.",
+        "start": 6.82,
+        "end": 7.2
+      },
+      {
+        "text": "It",
+        "start": 8.0,
+        "end": 8.12
+      },
+      {
+        "text": "finds",
+        "start": 8.12,
+        "end": 8.38
+      },
+      {
+        "text": "better",
+        "start": 8.38,
+        "end": 8.68
+      },
+      {
+        "text": "practical",
+        "start": 8.68,
+        "end": 9.12
+      },
+      {
+        "text": "alternatives.",
+        "start": 9.12,
+        "end": 9.68
+      },
+      {
+        "text": "First,",
+        "start": 10.88,
+        "end": 11.14
+      },
+      {
+        "text": "the",
+        "start": 11.14,
+        "end": 11.5
+      },
+      {
+        "text": "system",
+        "start": 11.5,
+        "end": 11.76
+      },
+      {
+        "text": "observes",
+        "start": 11.76,
+        "end": 12.22
+      },
+      {
+        "text": "the",
+        "start": 12.22,
+        "end": 12.46
+      },
+      {
+        "text": "real",
+        "start": 12.46,
+        "end": 12.68
+      },
+      {
+        "text": "factory.",
+        "start": 12.68,
+        "end": 13.1
+      },
+      {
+        "text": "Computer",
+        "start": 13.44,
+        "end": 13.78
+      },
+      {
+        "text": "vision",
+        "start": 13.78,
+        "end": 14.1
+      },
+      {
+        "text": "detects,",
+        "start": 14.1,
+        "end": 14.64
+      },
+      {
+        "text": "tracks",
+        "start": 14.64,
+        "end": 14.96
+      },
+      {
+        "text": "their",
+        "start": 14.96,
+        "end": 15.16
+      },
+      {
+        "text": "movement,",
+        "start": 15.16,
+        "end": 15.62
+      },
+      {
+        "text": "and",
+        "start": 15.62,
+        "end": 15.92
+      },
+      {
+        "text": "maps",
+        "start": 15.92,
+        "end": 16.16
+      },
+      {
+        "text": "it",
+        "start": 16.16,
+        "end": 16.32
+      },
+      {
+        "text": "into",
+        "start": 16.32,
+        "end": 16.48
+      },
+      {
+        "text": "factory",
+        "start": 16.48,
+        "end": 16.78
+      },
+      {
+        "text": "coordinates.",
+        "start": 16.78,
+        "end": 17.22
+      },
+      {
+        "text": "Instead",
+        "start": 17.56,
+        "end": 17.82
+      },
+      {
+        "text": "of",
+        "start": 17.82,
+        "end": 17.98
+      },
+      {
+        "text": "pixels,",
+        "start": 17.98,
+        "end": 18.56
+      },
+      {
+        "text": "it",
+        "start": 18.56,
+        "end": 18.64
+      },
+      {
+        "text": "builds",
+        "start": 18.64,
+        "end": 18.84
+      },
+      {
+        "text": "structured",
+        "start": 18.84,
+        "end": 19.24
+      },
+      {
+        "text": "information.",
+        "start": 19.24,
+        "end": 19.68
+      },
+      {
+        "text": "One",
+        "start": 20.18,
+        "end": 20.36
+      },
+      {
+        "text": "AI",
+        "start": 20.36,
+        "end": 20.56
+      },
+      {
+        "text": "model",
+        "start": 20.56,
+        "end": 20.92
+      },
+      {
+        "text": "should",
+        "start": 20.92,
+        "end": 21.18
+      },
+      {
+        "text": "not",
+        "start": 21.18,
+        "end": 21.34
+      },
+      {
+        "text": "be",
+        "start": 21.34,
+        "end": 21.48
+      },
+      {
+        "text": "responsible",
+        "start": 21.48,
+        "end": 21.84
+      },
+      {
+        "text": "for",
+        "start": 21.84,
+        "end": 22.2
+      },
+      {
+        "text": "every",
+        "start": 22.2,
+        "end": 22.44
+      },
+      {
+        "text": "decision.",
+        "start": 22.44,
+        "end": 22.86
+      },
+      {
+        "text": "Our",
+        "start": 23.48,
+        "end": 23.62
+      },
+      {
+        "text": "system",
+        "start": 23.62,
+        "end": 23.92
+      },
+      {
+        "text": "uses",
+        "start": 23.92,
+        "end": 24.2
+      },
+      {
+        "text": "specialized",
+        "start": 24.2,
+        "end": 24.6
+      },
+      {
+        "text": "agents.",
+        "start": 24.6,
+        "end": 25.36
+      },
+      {
+        "text": "Coordinated",
+        "start": 25.56,
+        "end": 25.96
+      },
+      {
+        "text": "by",
+        "start": 25.96,
+        "end": 26.18
+      },
+      {
+        "text": "Landgraf,",
+        "start": 26.18,
+        "end": 26.8
+      },
+      {
+        "text": "one",
+        "start": 26.8,
+        "end": 27.08
+      },
+      {
+        "text": "agent",
+        "start": 27.08,
+        "end": 27.32
+      },
+      {
+        "text": "understands",
+        "start": 27.32,
+        "end": 27.78
+      },
+      {
+        "text": "the",
+        "start": 27.78,
+        "end": 28.06
+      },
+      {
+        "text": "factory.",
+        "start": 28.06,
+        "end": 28.4
+      },
+      {
+        "text": "Another",
+        "start": 28.9,
+        "end": 29.02
+      },
+      {
+        "text": "analyzes",
+        "start": 29.02,
+        "end": 29.64
+      },
+      {
+        "text": "material.",
+        "start": 29.64,
+        "end": 30.0
+      },
+      {
+        "text": "Now",
+        "start": 30.0,
+        "end": 30.18
+      },
+      {
+        "text": "the",
+        "start": 30.18,
+        "end": 30.34
+      },
+      {
+        "text": "system",
+        "start": 30.34,
+        "end": 30.64
+      },
+      {
+        "text": "turns",
+        "start": 30.64,
+        "end": 30.98
+      },
+      {
+        "text": "the",
+        "start": 30.98,
+        "end": 31.16
+      },
+      {
+        "text": "factory",
+        "start": 31.16,
+        "end": 31.48
+      },
+      {
+        "text": "into",
+        "start": 31.48,
+        "end": 31.8
+      },
+      {
+        "text": "an",
+        "start": 31.8,
+        "end": 31.96
+      },
+      {
+        "text": "optimization",
+        "start": 31.96,
+        "end": 32.32
+      },
+      {
+        "text": "problem.",
+        "start": 32.32,
+        "end": 33.04
+      },
+      {
+        "text": "It",
+        "start": 33.2,
+        "end": 33.32
+      },
+      {
+        "text": "tests",
+        "start": 33.32,
+        "end": 33.56
+      },
+      {
+        "text": "many",
+        "start": 33.56,
+        "end": 33.78
+      },
+      {
+        "text": "possible",
+        "start": 33.78,
+        "end": 34.14
+      },
+      {
+        "text": "arrangements,",
+        "start": 34.14,
+        "end": 34.94
+      },
+      {
+        "text": "rejects",
+        "start": 34.94,
+        "end": 35.34
+      },
+      {
+        "text": "layouts",
+        "start": 35.34,
+        "end": 35.54
+      },
+      {
+        "text": "that",
+        "start": 35.54,
+        "end": 35.82
+      },
+      {
+        "text": "break",
+        "start": 35.82,
+        "end": 36.02
+      },
+      {
+        "text": "hard",
+        "start": 36.02,
+        "end": 36.24
+      },
+      {
+        "text": "constraints,",
+        "start": 36.24,
+        "end": 36.94
+      },
+      {
+        "text": "and",
+        "start": 37.08,
+        "end": 37.18
+      },
+      {
+        "text": "scores",
+        "start": 37.18,
+        "end": 37.44
+      },
+      {
+        "text": "the",
+        "start": 37.44,
+        "end": 37.64
+      },
+      {
+        "text": "feasible",
+        "start": 37.64,
+        "end": 37.86
+      },
+      {
+        "text": "alternatives,",
+        "start": 37.86,
+        "end": 38.4
+      },
+      {
+        "text": "and",
+        "start": 38.4,
+        "end": 38.9
+      },
+      {
+        "text": "balance",
+        "start": 38.9,
+        "end": 39.22
+      },
+      {
+        "text": "trade-offs.",
+        "start": 39.22,
+        "end": 39.84
+      },
+      {
+        "text": "A",
+        "start": 40.18,
+        "end": 40.28
+      },
+      {
+        "text": "better",
+        "start": 40.28,
+        "end": 40.5
+      },
+      {
+        "text": "layout",
+        "start": 40.5,
+        "end": 40.9
+      },
+      {
+        "text": "is",
+        "start": 40.9,
+        "end": 41.22
+      },
+      {
+        "text": "not",
+        "start": 41.22,
+        "end": 41.38
+      },
+      {
+        "text": "enough.",
+        "start": 41.38,
+        "end": 41.76
+      },
+      {
+        "text": "We",
+        "start": 41.76,
+        "end": 42.42
+      },
+      {
+        "text": "must",
+        "start": 42.42,
+        "end": 42.64
+      },
+      {
+        "text": "see",
+        "start": 42.64,
+        "end": 42.92
+      },
+      {
+        "text": "how",
+        "start": 42.92,
+        "end": 43.14
+      },
+      {
+        "text": "it",
+        "start": 43.14,
+        "end": 43.28
+      },
+      {
+        "text": "behaves.",
+        "start": 43.28,
+        "end": 44.26
+      },
+      {
+        "text": "30%",
+        "start": 44.72,
+        "end": 45.24
+      },
+      {
+        "text": "more",
+        "start": 45.24,
+        "end": 45.58
+      },
+      {
+        "text": "demand",
+        "start": 45.58,
+        "end": 46.0
+      },
+      {
+        "text": "creates",
+        "start": 46.0,
+        "end": 46.58
+      },
+      {
+        "text": "a",
+        "start": 46.58,
+        "end": 46.74
+      },
+      {
+        "text": "bottleneck.",
+        "start": 46.74,
+        "end": 47.66
+      },
+      {
+        "text": "The",
+        "start": 47.66,
+        "end": 47.92
+      },
+      {
+        "text": "proposed",
+        "start": 47.92,
+        "end": 48.26
+      },
+      {
+        "text": "layout",
+        "start": 48.26,
+        "end": 48.7
+      },
+      {
+        "text": "fixes",
+        "start": 48.7,
+        "end": 49.08
+      },
+      {
+        "text": "it.",
+        "start": 49.08,
+        "end": 49.52
+      },
+      {
+        "text": "The",
+        "start": 50.04,
+        "end": 50.18
+      },
+      {
+        "text": "result",
+        "start": 50.18,
+        "end": 50.48
+      },
+      {
+        "text": "is",
+        "start": 50.48,
+        "end": 50.76
+      },
+      {
+        "text": "not",
+        "start": 50.76,
+        "end": 50.88
+      },
+      {
+        "text": "just",
+        "start": 50.88,
+        "end": 51.08
+      },
+      {
+        "text": "a",
+        "start": 51.08,
+        "end": 51.26
+      },
+      {
+        "text": "new",
+        "start": 51.26,
+        "end": 51.34
+      },
+      {
+        "text": "drawing.",
+        "start": 51.34,
+        "end": 51.72
+      },
+      {
+        "text": "It",
+        "start": 51.72,
+        "end": 52.3
+      },
+      {
+        "text": "is",
+        "start": 52.3,
+        "end": 52.42
+      },
+      {
+        "text": "a",
+        "start": 52.42,
+        "end": 52.52
+      },
+      {
+        "text": "decision",
+        "start": 52.52,
+        "end": 52.86
+      },
+      {
+        "text": "backed",
+        "start": 52.86,
+        "end": 53.22
+      },
+      {
+        "text": "by",
+        "start": 53.22,
+        "end": 53.46
+      },
+      {
+        "text": "evidence.",
+        "start": 53.46,
+        "end": 53.8
+      },
+      {
+        "text": "The",
+        "start": 54.04,
+        "end": 54.26
+      },
+      {
+        "text": "system",
+        "start": 54.26,
+        "end": 54.52
+      },
+      {
+        "text": "compares",
+        "start": 54.52,
+        "end": 54.9
+      },
+      {
+        "text": "layout",
+        "start": 54.9,
+        "end": 55.24
+      },
+      {
+        "text": "alternatives.",
+        "start": 55.24,
+        "end": 55.7
+      },
+      {
+        "text": "It",
+        "start": 55.7,
+        "end": 56.04
+      },
+      {
+        "text": "shows",
+        "start": 56.04,
+        "end": 56.26
+      },
+      {
+        "text": "improvement,",
+        "start": 56.26,
+        "end": 56.88
+      },
+      {
+        "text": "explaining",
+        "start": 56.88,
+        "end": 57.24
+      },
+      {
+        "text": "the",
+        "start": 57.24,
+        "end": 57.46
+      },
+      {
+        "text": "trade-offs.",
+        "start": 57.46,
+        "end": 58.04
+      },
+      {
+        "text": "Lay",
+        "start": 58.16,
+        "end": 58.32
+      },
+      {
+        "text": "out",
+        "start": 58.32,
+        "end": 58.44
+      },
+      {
+        "text": "decisions",
+        "start": 58.44,
+        "end": 58.7
+      },
+      {
+        "text": "with",
+        "start": 58.7,
+        "end": 59.02
+      },
+      {
+        "text": "data",
+        "start": 59.02,
+        "end": 59.28
+      },
+      {
+        "text": "and",
+        "start": 59.28,
+        "end": 59.5
+      },
+      {
+        "text": "AI.",
+        "start": 59.5,
+        "end": 59.98
+      }
+    ],
+    "warnings": []
+  },
+  "metrics": {
+    "word_count": 161,
+    "speaking_seconds": 59.84,
+    "wpm": 161.4,
+    "window_wpm": [
+      {
+        "start": 0.14,
+        "end": 30.14,
+        "wpm": 154.0
+      },
+      {
+        "start": 30.14,
+        "end": 59.98,
+        "wpm": 168.9
+      }
+    ],
+    "fillers": [],
+    "fillers_per_minute": 0.0,
+    "ambiguous_counts": {},
+    "pauses": [
+      {
+        "start": 7.2,
+        "end": 8.0,
+        "duration": 0.8,
+        "after_punctuation": true,
+        "segment_id": "seg_2"
+      },
+      {
+        "start": 9.68,
+        "end": 10.88,
+        "duration": 1.2,
+        "after_punctuation": true,
+        "segment_id": "seg_3"
+      }
+    ],
+    "total_pause_seconds": 2.0,
+    "longest_pause_seconds": 1.2,
+    "mid_phrase_pause_count": 0,
+    "limitations": [
+      "Word timestamps are approximate, so pause lengths are estimates.",
+      "Whisper may omit 'um/uh', so filler counts are likely underestimates.",
+      "'you know' and 'I mean' are counted even when used literally.",
+      "Ambiguous words (like, so, ...) are listed but not counted as fillers."
+    ]
+  },
+  "delivery_notes": [
+    {
+      "label": "Speaking rate",
+      "value": "161 words/min",
+      "note": "within the 120-170 WPM reference range (a heuristic range, not a standard). Calculated as words divided by minutes, from the first to the last spoken word."
+    },
+    {
+      "label": "Filler words",
+      "value": "0 detected",
+      "note": "Speech recognition often omits 'um' and 'uh', so this may be an undercount."
+    },
+    {
+      "label": "Pauses of 0.7s or longer",
+      "value": "2",
+      "note": "Longest 1.2s; 0 occurred mid-phrase (possible hesitation), the rest after punctuation (natural rhythm). Based on word timestamps, so approximate."
+    }
+  ],
+  "deck": {
+    "source_name": "OCR_Presentation.pdf",
+    "slides": [
+      {
+        "slide_number": 1,
+        "text": "OCR\n\n\nOptical Character Recognition",
+        "word_count": 4,
+        "body_font_pt": 28.0,
+        "text_area_ratio": 0.16,
+        "image_count": 0,
+        "flags": [],
+        "image_path": "C:\\Users\\HP\\Desktop\\presentation_assessment\\temp\\cli_run\\slides\\slide_01.png"
+      },
+      {
+        "slide_number": 2,
+        "text": "Before computer vision\n\n\n1913         Optophone                          OCR in daily life\n                    Scans print and plays tones for blind readers\n\n                                                                                    Plates\n                                                                                                                          toll and parking gates1929          Tauschek reading machine\n                    Template matching with photocells\n\n                                                                            Mail & cheques\n                                                                                        automatic sorting\n1960s       OCR-A font, postal & cheque readers\n                   Machines read only fixed, special fonts\n                                                                                Passports & IDs\n                                                                                       border and hotel check-in\n1974–76       Kurzweil reading machine\n                          First omni-font OCR with speech output                               Invoices & receipts\n                                                                                    expense apps\n\n\n                                                                      Books & archives  Common limits: fixed fonts, clean scans, hand-built rules.\n                                                                                            searchable libraries\n\n\n\n\n                                                                                                                                                                     2",
+        "word_count": 83,
+        "body_font_pt": 16.0,
+        "text_area_ratio": 0.19,
+        "image_count": 0,
+        "flags": [
+          "dense_text"
+        ],
+        "image_path": "C:\\Users\\HP\\Desktop\\presentation_assessment\\temp\\cli_run\\slides\\slide_02.png"
+      },
+      {
+        "slide_number": 3,
+        "text": "No more retyping\n\n\nGoogle Translate: camera mode                 Samsung Gallery: extract text\n\n\n\n\n\n              ▶VIDEO PLACEHOLDER                              ▶VIDEO PLACEHOLDER\n              Screen recording of Google Translate camera (10–15 s)                             Screen recording of Samsung Gallery text extraction (10–15 s)\n\n\n\n\n\nPoint at a menu or sign. Text is found, read and translated live.           Open any photo, tap the text button, copy or share the text.\n\n\nLearned from data, so it works on any font, any angle, in the wild.\n\n\n                                                                                                                                                                     3",
+        "word_count": 72,
+        "body_font_pt": 14.0,
+        "text_area_ratio": 0.11,
+        "image_count": 0,
+        "flags": [],
+        "image_path": "C:\\Users\\HP\\Desktop\\presentation_assessment\\temp\\cli_run\\slides\\slide_03.png"
+      },
+      {
+        "slide_number": 4,
+        "text": "The basic pipeline\n\n\n\n\n\n                             Text Detector               Text Recognizer                                                        HELLO\n                                     Where is the text?                      What does it say?\n\n\n\n\n       Image\n\n\n\n\n                             Pre-processing                                                      Post-processing / language model\n\n\n\n…and there is more around the core. Next: open the Detector.\n\n\n\n                                                                                                                                                                     4",
+        "word_count": 34,
+        "body_font_pt": 16.0,
+        "text_area_ratio": 0.09,
+        "image_count": 0,
+        "flags": [],
+        "image_path": "C:\\Users\\HP\\Desktop\\presentation_assessment\\temp\\cli_run\\slides\\slide_04.png"
+      },
+      {
+        "slide_number": 5,
+        "text": "Inside the text detector\n\n\n\n\n    Job: find where the text is. Output: boxes, no letters yet.\n\n\n\n         Image in           CNN features             Text-ness map             Boxes out\n              photo, any size                         strokes, edges, shapes                     score every pixel                   one per word or line\n\n\n\n\n\n                                    ▶ANIMATION PLACEHOLDER\n                                   Heatmap fading in over a photo, then boxes snapping onto the words (loop, 5–8 s)\n\n\n\n\n\n                                                                                                                                                                     5",
+        "word_count": 55,
+        "body_font_pt": 12.0,
+        "text_area_ratio": 0.09,
+        "image_count": 0,
+        "flags": [
+          "small_text"
+        ],
+        "image_path": "C:\\Users\\HP\\Desktop\\presentation_assessment\\temp\\cli_run\\slides\\slide_05.png"
+      },
+      {
+        "slide_number": 6,
+        "text": "Detector architecture: CRAFT\n\n\n\n\n\n    1                              2                              3                              4\n\n                                                              HELLO\n\n\n\n\n\n  Backbone CNN            Upsample + merge        Two heatmaps             Boxes\n\n   Shrinks the image into rich            Brings back full resolution            Region: where characters            Linked characters become\n   features                                detail                                  are. Affinity: which ones link        word boxes\n\n\n\n\nSAY: it finds each character, then measures which characters belong together.\n\n\n\n     DETECT   →    RECOGNIZE                                                                                                                                   6",
+        "word_count": 55,
+        "body_font_pt": 14.0,
+        "text_area_ratio": 0.13,
+        "image_count": 0,
+        "flags": [],
+        "image_path": "C:\\Users\\HP\\Desktop\\presentation_assessment\\temp\\cli_run\\slides\\slide_06.png"
+      },
+      {
+        "slide_number": 7,
+        "text": "Choosing a toolkit\n\n\n\n\n  Toolkit                   Detector                       Recognizer                        Good for\n\n\n Tesseract                    Classical layout analysis         LSTM, line level                          Clean scanned documents, CPU only\n\n\n\n EasyOCR (our pick)       CRAFT                  CNN + BiLSTM + CTC (CRNN-style)        Scene text, 80+ languages\n\n\n\n PaddleOCR             DBNet                   CRNN / SVTR family                           Fast, strong on documents\n\n\n\n TrOCR                None (recognizer only)           ViT encoder + Transformer decoder         Line level, handwriting; needs a detector\n\n\n                                                                                                 Zero setup; paid, data leaves your\n Cloud APIs             Managed                  Managed\n                                                                                        machine\n\n\n\nWhy EasyOCR: one pip install, and detector and recognizer are separate steps we can show on screen.\n\n\n\n     DETECT   →    RECOGNIZE                                                                                                                                   7",
+        "word_count": 91,
+        "body_font_pt": 14.0,
+        "text_area_ratio": 0.22,
+        "image_count": 0,
+        "flags": [
+          "dense_text"
+        ],
+        "image_path": "C:\\Users\\HP\\Desktop\\presentation_assessment\\temp\\cli_run\\slides\\slide_07.png"
+      },
+      {
+        "slide_number": 8,
+        "text": "Coding time: detection\n\n\n\n\n\n   import easyocr, cv2\n\n   reader = easyocr.Reader(['en'])  # CRAFT + CRNN\n   img = cv2.imread('sign.jpg')\n\n   # detector only: boxes, no text yet\n                                                               ▶VIDEO PLACEHOLDER   boxes, _ = reader.detect(img)\n                                                                                                     Screen recording: run the cell, photo appears with green\n   for x1, x2, y1, y2 in boxes[0]:                                                                                                                         boxes\n       cv2.rectangle(img, (int(x1), int(y1)),\n                     (int(x2), int(y2)), (0,200,0), 2)\n\n\n\n\n\npip install easyocr opencv-python\n\n\n\n\n\n     DETECT   →    RECOGNIZE                                                                                                                                   8",
+        "word_count": 61,
+        "body_font_pt": 14.0,
+        "text_area_ratio": 0.15,
+        "image_count": 0,
+        "flags": [],
+        "image_path": "C:\\Users\\HP\\Desktop\\presentation_assessment\\temp\\cli_run\\slides\\slide_08.png"
+      },
+      {
+        "slide_number": 9,
+        "text": "Inside the text recognizer\n\n\n\n\n    Job: read one cropped word. Output: the text and a confidence.\n\n\n\n       Word crop            Read features               Pick letters                  Text out\n              cut out by a box                  CNN + BiLSTM                    one guess per slice                  \"HELLO\" + confidence\n\n\n\n\n\n                                    ▶ANIMATION PLACEHOLDER\n                               A window sliding left to right over a word crop, letters appearing one by one (5–8 s)\n\n\n\n\n\n                                                                                                                                                                     9",
+        "word_count": 58,
+        "body_font_pt": 12.0,
+        "text_area_ratio": 0.09,
+        "image_count": 0,
+        "flags": [
+          "small_text"
+        ],
+        "image_path": "C:\\Users\\HP\\Desktop\\presentation_assessment\\temp\\cli_run\\slides\\slide_09.png"
+      },
+      {
+        "slide_number": 10,
+        "text": "Recognizer architecture: CRNN\n\n\n\n\n\n    1                              2                              3                              4\n       HELLO                     → HELLO\n\n\n\n\n  Word crop             CNN                    BiLSTM                  CTC decode\n   Resized to a fixed height             Turns the crop into feature          Reads the columns left and         Merges repeats, drops\n                                   columns                                right                                blanks\n\n\n\n\nPer-slice predictions\n H   H    E    E     L     L    –     L   O   O          HELLO\n\n\nblank (–) lets the two L’s stay separate\n\n\n\n     DETECT   →    RECOGNIZE                                                                                                                                    10",
+        "word_count": 62,
+        "body_font_pt": 14.0,
+        "text_area_ratio": 0.2,
+        "image_count": 0,
+        "flags": [],
+        "image_path": "C:\\Users\\HP\\Desktop\\presentation_assessment\\temp\\cli_run\\slides\\slide_10.png"
+      },
+      {
+        "slide_number": 11,
+        "text": "Coding time: recognition\n\n\n\n\n\n   results = reader.readtext('sign.jpg')\n\n   for box, text, conf in results:\n       print(f\"{text}  ({conf:.2f})\")\n\n\n\n\n\n                                                               ▶VIDEO PLACEHOLDER\n                                                                                                    Screen recording: output cell printing text and confidence\n                                                                                                                                              for each box\n\n   Try these knobs\n\n   decoder='beamsearch'  →  slower, often better\n\n   detail=0  →  text only, no boxes\n\n   paragraph=True  →  merge lines into blocks\n\n\n\n\n\n     DETECT   →    RECOGNIZE                                                                                                                                    11",
+        "word_count": 51,
+        "body_font_pt": 14.0,
+        "text_area_ratio": 0.13,
+        "image_count": 0,
+        "flags": [],
+        "image_path": "C:\\Users\\HP\\Desktop\\presentation_assessment\\temp\\cli_run\\slides\\slide_11.png"
+      },
+      {
+        "slide_number": 12,
+        "text": "Is it easy?\n\n\n\n\n\n                                                 Fonts & handwriting                Bad imaging\n                                                          Endless styles, no fixed template                 Blur, glare, low light, perspectiveNo.\n                                                                                                   Scripts\n                                      Odd geometry\n                                                                                                              Arabic: cursive, right to left, shapes\n                                                        Curved, rotated, vertical text\nBoth stages break in the wild, in                                                      change\ndifferent ways.\n\n\n\n                                                Layout                                  Look-alikes\n                                                     Columns, tables, reading order          O vs 0, l vs 1: needs context\n\n\n\n\n\n                                                                                                                                                                      12",
+        "word_count": 56,
+        "body_font_pt": 14.0,
+        "text_area_ratio": 0.19,
+        "image_count": 0,
+        "flags": [],
+        "image_path": "C:\\Users\\HP\\Desktop\\presentation_assessment\\temp\\cli_run\\slides\\slide_12.png"
+      },
+      {
+        "slide_number": 13,
+        "text": "Thank you\n\n\n\n           Questions?",
+        "word_count": 3,
+        "body_font_pt": 28.0,
+        "text_area_ratio": 0.09,
+        "image_count": 0,
+        "flags": [],
+        "image_path": "C:\\Users\\HP\\Desktop\\presentation_assessment\\temp\\cli_run\\slides\\slide_13.png"
+      }
+    ],
+    "warnings": [],
+    "limitations": [
+      "Thresholds (word count, font size) are screening heuristics, not design judgments.",
+      "PDF text order can differ from visual reading order.",
+      "Text inside images (charts, screenshots) is not extracted.",
+      "Font sizes are normalized to a 16:9 reference slide.",
+      "Tables and diagram labels count as text, so structured slides can be flagged as dense."
+    ]
+  },
+  "slide_flag_summary": {
+    "dense_text": [
+      2,
+      7
+    ],
+    "small_text": [
+      5,
+      9
+    ]
+  },
+  "alignment": {
+    "experimental": true,
+    "segments": [
+      {
+        "segment_id": "seg_0",
+        "slide_number": null,
+        "overlap_score": 0.0,
+        "sequence_ratio": 0.0,
+        "reads_slide": false
+      },
+      {
+        "segment_id": "seg_1",
+        "slide_number": null,
+        "overlap_score": 0.0,
+        "sequence_ratio": 0.0,
+        "reads_slide": false
+      },
+      {
+        "segment_id": "seg_2",
+        "slide_number": null,
+        "overlap_score": 0.0,
+        "sequence_ratio": 0.0,
+        "reads_slide": false
+      },
+      {
+        "segment_id": "seg_3",
+        "slide_number": null,
+        "overlap_score": 0.0,
+        "sequence_ratio": 0.0,
+        "reads_slide": false
+      },
+      {
+        "segment_id": "seg_4",
+        "slide_number": null,
+        "overlap_score": 0.0,
+        "sequence_ratio": 0.0,
+        "reads_slide": false
+      },
+      {
+        "segment_id": "seg_5",
+        "slide_number": null,
+        "overlap_score": 0.0,
+        "sequence_ratio": 0.0,
+        "reads_slide": false
+      },
+      {
+        "segment_id": "seg_6",
+        "slide_number": null,
+        "overlap_score": 0.0,
+        "sequence_ratio": 0.0,
+        "reads_slide": false
+      },
+      {
+        "segment_id": "seg_7",
+        "slide_number": null,
+        "overlap_score": 0.0,
+        "sequence_ratio": 0.0,
+        "reads_slide": false
+      },
+      {
+        "segment_id": "seg_8",
+        "slide_number": null,
+        "overlap_score": 0.0,
+        "sequence_ratio": 0.0,
+        "reads_slide": false
+      },
+      {
+        "segment_id": "seg_9",
+        "slide_number": null,
+        "overlap_score": 0.0,
+        "sequence_ratio": 0.0,
+        "reads_slide": false
+      },
+      {
+        "segment_id": "seg_10",
+        "slide_number": null,
+        "overlap_score": 0.0,
+        "sequence_ratio": 0.0,
+        "reads_slide": false
+      },
+      {
+        "segment_id": "seg_11",
+        "slide_number": null,
+        "overlap_score": 0.0,
+        "sequence_ratio": 0.0,
+        "reads_slide": false
+      },
+      {
+        "segment_id": "seg_12",
+        "slide_number": null,
+        "overlap_score": 0.0,
+        "sequence_ratio": 0.0,
+        "reads_slide": false
+      },
+      {
+        "segment_id": "seg_13",
+        "slide_number": null,
+        "overlap_score": 0.0,
+        "sequence_ratio": 0.0,
+        "reads_slide": false
+      },
+      {
+        "segment_id": "seg_14",
+        "slide_number": null,
+        "overlap_score": 0.0,
+        "sequence_ratio": 0.0,
+        "reads_slide": false
+      },
+      {
+        "segment_id": "seg_15",
+        "slide_number": null,
+        "overlap_score": 0.0,
+        "sequence_ratio": 0.0,
+        "reads_slide": false
+      },
+      {
+        "segment_id": "seg_16",
+        "slide_number": null,
+        "overlap_score": 0.0,
+        "sequence_ratio": 0.0,
+        "reads_slide": false
+      },
+      {
+        "segment_id": "seg_17",
+        "slide_number": null,
+        "overlap_score": 0.0,
+        "sequence_ratio": 0.0,
+        "reads_slide": false
+      }
+    ],
+    "reading_ratio": 0.0,
+    "matched_segment_ratio": 0.0,
+    "unmatched_slides": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "order_consistency": null,
+    "limitations": [
+      "Experimental: matching uses text overlap only, with no video or slide-change detection.",
+      "Slides that are mostly images, charts or diagrams cannot be matched by text.",
+      "A high 'reading' share can also mean a scripted talk that matches its own slides.",
+      "Low order consistency suggests the matches are unreliable or the speaker jumped around."
+    ]
+  },
+  "findings": [
+    {
+      "criterion": "opening",
+      "kind": "strength",
+      "observation": "Engaging hook that sets context for the talk.",
+      "evidence": {
+        "quote": "Inside a factory, every movement matters.",
+        "segment_ids": [
+          "seg_0"
+        ],
+        "slide_numbers": []
+      },
+      "recommendation": "",
+      "confidence": "medium",
+      "start": 0.0,
+      "end": 2.44,
+      "confidence_note": "Lowered to medium: 'high' needs two or more supporting segments."
+    },
+    {
+      "criterion": "structure",
+      "kind": "strength",
+      "observation": "Presents a clear sequential roadmap (observation, vision, agents, optimization).",
+      "evidence": {
+        "quote": "First, the system observes the real factory.",
+        "segment_ids": [
+          "seg_4"
+        ],
+        "slide_numbers": []
+      },
+      "recommendation": "",
+      "confidence": "low",
+      "start": 10.88,
+      "end": 13.139999,
+      "confidence_note": "Lowered to low: this criterion concerns the whole talk but cites a single segment."
+    },
+    {
+      "criterion": "coherence",
+      "kind": "strength",
+      "observation": "Logical flow connects each idea to the next.",
+      "evidence": {
+        "quote": "Computer vision detects, tracks their movement, and maps it into factory coordinates.",
+        "segment_ids": [
+          "seg_5"
+        ],
+        "slide_numbers": []
+      },
+      "recommendation": "",
+      "confidence": "low",
+      "start": 13.54,
+      "end": 17.38,
+      "confidence_note": "Lowered to low: this criterion concerns the whole talk but cites a single segment."
+    },
+    {
+      "criterion": "explanation",
+      "kind": "strength",
+      "observation": "Explains technical transformation from raw pixels to structured data.",
+      "evidence": {
+        "quote": "Instead of pixels, it builds structured information.",
+        "segment_ids": [
+          "seg_6"
+        ],
+        "slide_numbers": []
+      },
+      "recommendation": "",
+      "confidence": "medium",
+      "start": 17.619999,
+      "end": 19.8,
+      "confidence_note": "Lowered to medium: 'high' needs two or more supporting segments."
+    },
+    {
+      "criterion": "examples_evidence",
+      "kind": "strength",
+      "observation": "Provides a concrete quantitative example of demand increase and bottleneck resolution.",
+      "evidence": {
+        "quote": "30% more demand creates a bottleneck. The proposed layout fixes it.",
+        "segment_ids": [
+          "seg_14"
+        ],
+        "slide_numbers": []
+      },
+      "recommendation": "",
+      "confidence": "medium",
+      "start": 44.719997,
+      "end": 49.48,
+      "confidence_note": "Lowered to medium: 'high' needs two or more supporting segments."
+    },
+    {
+      "criterion": "conclusion",
+      "kind": "strength",
+      "observation": "Ends with a concise summary emphasizing data‑driven layout decisions.",
+      "evidence": {
+        "quote": "Lay out decisions with data and AI.",
+        "segment_ids": [
+          "seg_17"
+        ],
+        "slide_numbers": []
+      },
+      "recommendation": "",
+      "confidence": "medium",
+      "start": 57.94,
+      "end": 59.84,
+      "confidence_note": "Lowered to medium: 'high' needs two or more supporting segments."
+    }
+  ],
+  "not_assessed": [],
+  "rejected_count": 0,
+  "strengths": [
+    {
+      "criterion": "opening",
+      "kind": "strength",
+      "observation": "Engaging hook that sets context for the talk.",
+      "evidence": {
+        "quote": "Inside a factory, every movement matters.",
+        "segment_ids": [
+          "seg_0"
+        ],
+        "slide_numbers": []
+      },
+      "recommendation": "",
+      "confidence": "medium",
+      "start": 0.0,
+      "end": 2.44,
+      "confidence_note": "Lowered to medium: 'high' needs two or more supporting segments."
+    },
+    {
+      "criterion": "explanation",
+      "kind": "strength",
+      "observation": "Explains technical transformation from raw pixels to structured data.",
+      "evidence": {
+        "quote": "Instead of pixels, it builds structured information.",
+        "segment_ids": [
+          "seg_6"
+        ],
+        "slide_numbers": []
+      },
+      "recommendation": "",
+      "confidence": "medium",
+      "start": 17.619999,
+      "end": 19.8,
+      "confidence_note": "Lowered to medium: 'high' needs two or more supporting segments."
+    },
+    {
+      "criterion": "examples_evidence",
+      "kind": "strength",
+      "observation": "Provides a concrete quantitative example of demand increase and bottleneck resolution.",
+      "evidence": {
+        "quote": "30% more demand creates a bottleneck. The proposed layout fixes it.",
+        "segment_ids": [
+          "seg_14"
+        ],
+        "slide_numbers": []
+      },
+      "recommendation": "",
+      "confidence": "medium",
+      "start": 44.719997,
+      "end": 49.48,
+      "confidence_note": "Lowered to medium: 'high' needs two or more supporting segments."
+    }
+  ],
+  "priorities": [],
+  "timings": {
+    "slides": 1.12,
+    "audio": 0.91,
+    "transcription": 7.52,
+    "metrics": 0.0,
+    "alignment": 0.01,
+    "assessment": 3.07
+  },
+  "warnings": [],
+  "limitations": [
+    "Speech recognition can mishear words, which affects transcript-based findings and filler counts.",
+    "Content findings come from a language model. Code verifies that their quotes, segments and slides exist, not that the judgment is correct.",
+    "Non-verbal communication (gestures, eye contact, posture) is not assessed.",
+    "No overall score is given: the criteria have not been validated against human reviewers.",
+    "Findings are verified only for evidence existence (IDs, quotes, slides), not for correctness of the judgment.",
+    "Quotes are matched after normalizing case and punctuation.",
+    "Timestamps come from the cited transcript segments.",
+    "Word timestamps are approximate, so pause lengths are estimates.",
+    "Whisper may omit 'um/uh', so filler counts are likely underestimates.",
+    "'you know' and 'I mean' are counted even when used literally.",
+    "Ambiguous words (like, so, ...) are listed but not counted as fillers.",
+    "Thresholds (word count, font size) are screening heuristics, not design judgments.",
+    "PDF text order can differ from visual reading order.",
+    "Text inside images (charts, screenshots) is not extracted.",
+    "Font sizes are normalized to a 16:9 reference slide.",
+    "Tables and diagram labels count as text, so structured slides can be flagged as dense.",
+    "Experimental: matching uses text overlap only, with no video or slide-change detection.",
+    "Slides that are mostly images, charts or diagrams cannot be matched by text.",
+    "A high 'reading' share can also mean a scripted talk that matches its own slides.",
+    "Low order consistency suggests the matches are unreliable or the speaker jumped around."
+  ]
+}

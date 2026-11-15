@@ -1,0 +1,952 @@
+{
+  "text": "Inside a factory, every movement matters. The position of machines affects travel distance. It creates congestion and affects flow. It finds better practical alternatives. First, the system observes the real factory. Computer vision detects, tracks their movement, and maps it into factory coordinates. Instead of pixels, it builds structured information. One AI model should not be responsible for every decision. Our system uses specialized agents. Coordinated by Landgraf, one agent understands the factory. Another analyzes material. Now the system turns the factory into an optimization problem. It tests many possible arrangements, rejects layouts that break hard constraints, and scores the feasible alternatives, and balance trade-offs. A better layout is not enough. We must see how it behaves. 30% more demand creates a bottleneck. The proposed layout fixes it. The result is not just a new drawing. It is a decision backed by evidence. The system compares layout alternatives. It shows improvement, explaining the trade-offs. Lay out decisions with data and AI.",
+  "duration": 60.046815232,
+  "segments": [
+    {
+      "id": "seg_0",
+      "text": "Inside a factory, every movement matters.",
+      "start": 0.0,
+      "end": 2.4199998
+    },
+    {
+      "id": "seg_1",
+      "text": "The position of machines affects travel distance.",
+      "start": 2.9399998,
+      "end": 5.1
+    },
+    {
+      "id": "seg_2",
+      "text": "It creates congestion and affects flow.",
+      "start": 5.3399997,
+      "end": 7.24
+    },
+    {
+      "id": "seg_3",
+      "text": "It finds better practical alternatives.",
+      "start": 7.96,
+      "end": 9.84
+    },
+    {
+      "id": "seg_4",
+      "text": "First, the system observes the real factory.",
+      "start": 10.88,
+      "end": 13.139999
+    },
+    {
+      "id": "seg_5",
+      "text": "Computer vision detects, tracks their movement, and maps it into factory coordinates.",
+      "start": 13.54,
+      "end": 17.3
+    },
+    {
+      "id": "seg_6",
+      "text": "Instead of pixels, it builds structured information.",
+      "start": 17.64,
+      "end": 19.8
+    },
+    {
+      "id": "seg_7",
+      "text": "One AI model should not be responsible for every decision.",
+      "start": 20.18,
+      "end": 22.859999
+    },
+    {
+      "id": "seg_8",
+      "text": "Our system uses specialized agents.",
+      "start": 23.5,
+      "end": 25.22
+    },
+    {
+      "id": "seg_9",
+      "text": "Coordinated by Landgraf, one agent understands the factory.",
+      "start": 25.66,
+      "end": 28.439999
+    },
+    {
+      "id": "seg_10",
+      "text": "Another analyzes material.",
+      "start": 28.439999,
+      "end": 30.019999
+    },
+    {
+      "id": "seg_11",
+      "text": "Now the system turns the factory into an optimization problem.",
+      "start": 30.06,
+      "end": 32.98
+    },
+    {
+      "id": "seg_12",
+      "text": "It tests many possible arrangements, rejects layouts that break hard constraints,",
+      "start": 33.239998,
+      "end": 36.76
+    },
+    {
+      "id": "seg_13",
+      "text": "and scores the feasible alternatives, and balance trade-offs.",
+      "start": 37.079998,
+      "end": 39.84
+    },
+    {
+      "id": "seg_14",
+      "text": "A better layout is not enough.",
+      "start": 40.199997,
+      "end": 41.84
+    },
+    {
+      "id": "seg_15",
+      "text": "We must see how it behaves.",
+      "start": 42.3,
+      "end": 43.859997
+    },
+    {
+      "id": "seg_16",
+      "text": "30% more demand creates a bottleneck.",
+      "start": 44.719997,
+      "end": 47.339996
+    },
+    {
+      "id": "seg_17",
+      "text": "The proposed layout fixes it.",
+      "start": 47.78,
+      "end": 49.48
+    },
+    {
+      "id": "seg_18",
+      "text": "The result is not just a new drawing.",
+      "start": 50.059998,
+      "end": 51.78
+    },
+    {
+      "id": "seg_19",
+      "text": "It is a decision backed by evidence.",
+      "start": 52.16,
+      "end": 53.879997
+    },
+    {
+      "id": "seg_20",
+      "text": "The system compares layout alternatives.",
+      "start": 54.16,
+      "end": 55.719997
+    },
+    {
+      "id": "seg_21",
+      "text": "It shows improvement, explaining the trade-offs.",
+      "start": 55.719997,
+      "end": 57.96
+    },
+    {
+      "id": "seg_22",
+      "text": "Lay out decisions with data and AI.",
+      "start": 57.96,
+      "end": 59.84
+    }
+  ],
+  "words": [
+    {
+      "text": "Inside",
+      "start": 0.02,
+      "end": 0.42
+    },
+    {
+      "text": "a",
+      "start": 0.42,
+      "end": 0.64
+    },
+    {
+      "text": "factory,",
+      "start": 0.64,
+      "end": 1.46
+    },
+    {
+      "text": "every",
+      "start": 1.46,
+      "end": 1.58
+    },
+    {
+      "text": "movement",
+      "start": 1.58,
+      "end": 1.94
+    },
+    {
+      "text": "matters.",
+      "start": 1.94,
+      "end": 2.38
+    },
+    {
+      "text": "The",
+      "start": 2.9,
+      "end": 3.02
+    },
+    {
+      "text": "position",
+      "start": 3.02,
+      "end": 3.32
+    },
+    {
+      "text": "of",
+      "start": 3.32,
+      "end": 3.52
+    },
+    {
+      "text": "machines",
+      "start": 3.52,
+      "end": 3.84
+    },
+    {
+      "text": "affects",
+      "start": 3.84,
+      "end": 4.22
+    },
+    {
+      "text": "travel",
+      "start": 4.22,
+      "end": 4.62
+    },
+    {
+      "text": "distance.",
+      "start": 4.62,
+      "end": 5.0
+    },
+    {
+      "text": "It",
+      "start": 5.2,
+      "end": 5.38
+    },
+    {
+      "text": "creates",
+      "start": 5.38,
+      "end": 5.7
+    },
+    {
+      "text": "congestion",
+      "start": 5.7,
+      "end": 6.16
+    },
+    {
+      "text": "and",
+      "start": 6.16,
+      "end": 6.54
+    },
+    {
+      "text": "affects",
+      "start": 6.54,
+      "end": 6.82
+    },
+    {
+      "text": "flow.",
+      "start": 6.82,
+      "end": 7.18
+    },
+    {
+      "text": "It",
+      "start": 7.96,
+      "end": 8.12
+    },
+    {
+      "text": "finds",
+      "start": 8.12,
+      "end": 8.4
+    },
+    {
+      "text": "better",
+      "start": 8.4,
+      "end": 8.68
+    },
+    {
+      "text": "practical",
+      "start": 8.68,
+      "end": 9.12
+    },
+    {
+      "text": "alternatives.",
+      "start": 9.12,
+      "end": 9.68
+    },
+    {
+      "text": "First,",
+      "start": 10.88,
+      "end": 11.34
+    },
+    {
+      "text": "the",
+      "start": 11.34,
+      "end": 11.5
+    },
+    {
+      "text": "system",
+      "start": 11.5,
+      "end": 11.76
+    },
+    {
+      "text": "observes",
+      "start": 11.76,
+      "end": 12.22
+    },
+    {
+      "text": "the",
+      "start": 12.22,
+      "end": 12.46
+    },
+    {
+      "text": "real",
+      "start": 12.46,
+      "end": 12.68
+    },
+    {
+      "text": "factory.",
+      "start": 12.68,
+      "end": 13.1
+    },
+    {
+      "text": "Computer",
+      "start": 13.44,
+      "end": 13.78
+    },
+    {
+      "text": "vision",
+      "start": 13.78,
+      "end": 14.1
+    },
+    {
+      "text": "detects,",
+      "start": 14.1,
+      "end": 14.64
+    },
+    {
+      "text": "tracks",
+      "start": 14.64,
+      "end": 14.96
+    },
+    {
+      "text": "their",
+      "start": 14.96,
+      "end": 15.16
+    },
+    {
+      "text": "movement,",
+      "start": 15.16,
+      "end": 15.58
+    },
+    {
+      "text": "and",
+      "start": 15.58,
+      "end": 15.92
+    },
+    {
+      "text": "maps",
+      "start": 15.92,
+      "end": 16.16
+    },
+    {
+      "text": "it",
+      "start": 16.16,
+      "end": 16.32
+    },
+    {
+      "text": "into",
+      "start": 16.32,
+      "end": 16.48
+    },
+    {
+      "text": "factory",
+      "start": 16.48,
+      "end": 16.78
+    },
+    {
+      "text": "coordinates.",
+      "start": 16.78,
+      "end": 17.22
+    },
+    {
+      "text": "Instead",
+      "start": 17.54,
+      "end": 17.84
+    },
+    {
+      "text": "of",
+      "start": 17.84,
+      "end": 17.98
+    },
+    {
+      "text": "pixels,",
+      "start": 17.98,
+      "end": 18.3
+    },
+    {
+      "text": "it",
+      "start": 18.3,
+      "end": 18.62
+    },
+    {
+      "text": "builds",
+      "start": 18.62,
+      "end": 18.84
+    },
+    {
+      "text": "structured",
+      "start": 18.84,
+      "end": 19.22
+    },
+    {
+      "text": "information.",
+      "start": 19.22,
+      "end": 19.66
+    },
+    {
+      "text": "One",
+      "start": 20.16,
+      "end": 20.34
+    },
+    {
+      "text": "AI",
+      "start": 20.34,
+      "end": 20.56
+    },
+    {
+      "text": "model",
+      "start": 20.56,
+      "end": 20.92
+    },
+    {
+      "text": "should",
+      "start": 20.92,
+      "end": 21.18
+    },
+    {
+      "text": "not",
+      "start": 21.18,
+      "end": 21.34
+    },
+    {
+      "text": "be",
+      "start": 21.34,
+      "end": 21.48
+    },
+    {
+      "text": "responsible",
+      "start": 21.48,
+      "end": 21.84
+    },
+    {
+      "text": "for",
+      "start": 21.84,
+      "end": 22.18
+    },
+    {
+      "text": "every",
+      "start": 22.18,
+      "end": 22.42
+    },
+    {
+      "text": "decision.",
+      "start": 22.42,
+      "end": 22.82
+    },
+    {
+      "text": "Our",
+      "start": 23.48,
+      "end": 23.62
+    },
+    {
+      "text": "system",
+      "start": 23.62,
+      "end": 23.9
+    },
+    {
+      "text": "uses",
+      "start": 23.9,
+      "end": 24.18
+    },
+    {
+      "text": "specialized",
+      "start": 24.18,
+      "end": 24.6
+    },
+    {
+      "text": "agents.",
+      "start": 24.6,
+      "end": 25.16
+    },
+    {
+      "text": "Coordinated",
+      "start": 25.58,
+      "end": 25.96
+    },
+    {
+      "text": "by",
+      "start": 25.96,
+      "end": 26.18
+    },
+    {
+      "text": "Landgraf,",
+      "start": 26.18,
+      "end": 26.78
+    },
+    {
+      "text": "one",
+      "start": 26.78,
+      "end": 27.08
+    },
+    {
+      "text": "agent",
+      "start": 27.08,
+      "end": 27.32
+    },
+    {
+      "text": "understands",
+      "start": 27.32,
+      "end": 27.78
+    },
+    {
+      "text": "the",
+      "start": 27.78,
+      "end": 28.06
+    },
+    {
+      "text": "factory.",
+      "start": 28.06,
+      "end": 28.38
+    },
+    {
+      "text": "Another",
+      "start": 28.9,
+      "end": 29.04
+    },
+    {
+      "text": "analyzes",
+      "start": 29.04,
+      "end": 29.64
+    },
+    {
+      "text": "material.",
+      "start": 29.64,
+      "end": 30.0
+    },
+    {
+      "text": "Now",
+      "start": 30.04,
+      "end": 30.2
+    },
+    {
+      "text": "the",
+      "start": 30.2,
+      "end": 30.36
+    },
+    {
+      "text": "system",
+      "start": 30.36,
+      "end": 30.64
+    },
+    {
+      "text": "turns",
+      "start": 30.64,
+      "end": 30.98
+    },
+    {
+      "text": "the",
+      "start": 30.98,
+      "end": 31.16
+    },
+    {
+      "text": "factory",
+      "start": 31.16,
+      "end": 31.48
+    },
+    {
+      "text": "into",
+      "start": 31.48,
+      "end": 31.8
+    },
+    {
+      "text": "an",
+      "start": 31.8,
+      "end": 31.96
+    },
+    {
+      "text": "optimization",
+      "start": 31.96,
+      "end": 32.32
+    },
+    {
+      "text": "problem.",
+      "start": 32.32,
+      "end": 33.06
+    },
+    {
+      "text": "It",
+      "start": 33.2,
+      "end": 33.32
+    },
+    {
+      "text": "tests",
+      "start": 33.32,
+      "end": 33.56
+    },
+    {
+      "text": "many",
+      "start": 33.56,
+      "end": 33.78
+    },
+    {
+      "text": "possible",
+      "start": 33.78,
+      "end": 34.16
+    },
+    {
+      "text": "arrangements,",
+      "start": 34.16,
+      "end": 34.9
+    },
+    {
+      "text": "rejects",
+      "start": 34.9,
+      "end": 35.34
+    },
+    {
+      "text": "layouts",
+      "start": 35.34,
+      "end": 35.54
+    },
+    {
+      "text": "that",
+      "start": 35.54,
+      "end": 35.82
+    },
+    {
+      "text": "break",
+      "start": 35.82,
+      "end": 36.02
+    },
+    {
+      "text": "hard",
+      "start": 36.02,
+      "end": 36.24
+    },
+    {
+      "text": "constraints,",
+      "start": 36.24,
+      "end": 36.88
+    },
+    {
+      "text": "and",
+      "start": 37.06,
+      "end": 37.16
+    },
+    {
+      "text": "scores",
+      "start": 37.16,
+      "end": 37.44
+    },
+    {
+      "text": "the",
+      "start": 37.44,
+      "end": 37.64
+    },
+    {
+      "text": "feasible",
+      "start": 37.64,
+      "end": 37.86
+    },
+    {
+      "text": "alternatives,",
+      "start": 37.86,
+      "end": 38.38
+    },
+    {
+      "text": "and",
+      "start": 38.38,
+      "end": 38.9
+    },
+    {
+      "text": "balance",
+      "start": 38.9,
+      "end": 39.24
+    },
+    {
+      "text": "trade-offs.",
+      "start": 39.24,
+      "end": 39.9
+    },
+    {
+      "text": "A",
+      "start": 40.16,
+      "end": 40.28
+    },
+    {
+      "text": "better",
+      "start": 40.28,
+      "end": 40.5
+    },
+    {
+      "text": "layout",
+      "start": 40.5,
+      "end": 40.88
+    },
+    {
+      "text": "is",
+      "start": 40.88,
+      "end": 41.22
+    },
+    {
+      "text": "not",
+      "start": 41.22,
+      "end": 41.38
+    },
+    {
+      "text": "enough.",
+      "start": 41.38,
+      "end": 41.74
+    },
+    {
+      "text": "We",
+      "start": 42.3,
+      "end": 42.44
+    },
+    {
+      "text": "must",
+      "start": 42.44,
+      "end": 42.64
+    },
+    {
+      "text": "see",
+      "start": 42.64,
+      "end": 42.92
+    },
+    {
+      "text": "how",
+      "start": 42.92,
+      "end": 43.14
+    },
+    {
+      "text": "it",
+      "start": 43.14,
+      "end": 43.28
+    },
+    {
+      "text": "behaves.",
+      "start": 43.28,
+      "end": 43.64
+    },
+    {
+      "text": "30%",
+      "start": 44.72,
+      "end": 45.26
+    },
+    {
+      "text": "more",
+      "start": 45.26,
+      "end": 45.58
+    },
+    {
+      "text": "demand",
+      "start": 45.58,
+      "end": 45.96
+    },
+    {
+      "text": "creates",
+      "start": 45.96,
+      "end": 46.58
+    },
+    {
+      "text": "a",
+      "start": 46.58,
+      "end": 46.74
+    },
+    {
+      "text": "bottleneck.",
+      "start": 46.74,
+      "end": 47.32
+    },
+    {
+      "text": "The",
+      "start": 47.74,
+      "end": 47.94
+    },
+    {
+      "text": "proposed",
+      "start": 47.94,
+      "end": 48.32
+    },
+    {
+      "text": "layout",
+      "start": 48.32,
+      "end": 48.7
+    },
+    {
+      "text": "fixes",
+      "start": 48.7,
+      "end": 49.08
+    },
+    {
+      "text": "it.",
+      "start": 49.08,
+      "end": 49.52
+    },
+    {
+      "text": "The",
+      "start": 50.04,
+      "end": 50.18
+    },
+    {
+      "text": "result",
+      "start": 50.18,
+      "end": 50.46
+    },
+    {
+      "text": "is",
+      "start": 50.46,
+      "end": 50.76
+    },
+    {
+      "text": "not",
+      "start": 50.76,
+      "end": 50.88
+    },
+    {
+      "text": "just",
+      "start": 50.88,
+      "end": 51.08
+    },
+    {
+      "text": "a",
+      "start": 51.08,
+      "end": 51.26
+    },
+    {
+      "text": "new",
+      "start": 51.26,
+      "end": 51.34
+    },
+    {
+      "text": "drawing.",
+      "start": 51.34,
+      "end": 51.7
+    },
+    {
+      "text": "It",
+      "start": 52.16,
+      "end": 52.32
+    },
+    {
+      "text": "is",
+      "start": 52.32,
+      "end": 52.42
+    },
+    {
+      "text": "a",
+      "start": 52.42,
+      "end": 52.52
+    },
+    {
+      "text": "decision",
+      "start": 52.52,
+      "end": 52.88
+    },
+    {
+      "text": "backed",
+      "start": 52.88,
+      "end": 53.22
+    },
+    {
+      "text": "by",
+      "start": 53.22,
+      "end": 53.48
+    },
+    {
+      "text": "evidence.",
+      "start": 53.48,
+      "end": 53.76
+    },
+    {
+      "text": "The",
+      "start": 54.04,
+      "end": 54.26
+    },
+    {
+      "text": "system",
+      "start": 54.26,
+      "end": 54.52
+    },
+    {
+      "text": "compares",
+      "start": 54.52,
+      "end": 54.9
+    },
+    {
+      "text": "layout",
+      "start": 54.9,
+      "end": 55.24
+    },
+    {
+      "text": "alternatives.",
+      "start": 55.24,
+      "end": 55.64
+    },
+    {
+      "text": "It",
+      "start": 55.22,
+      "end": 56.06
+    },
+    {
+      "text": "shows",
+      "start": 56.06,
+      "end": 56.26
+    },
+    {
+      "text": "improvement,",
+      "start": 56.26,
+      "end": 56.8
+    },
+    {
+      "text": "explaining",
+      "start": 56.8,
+      "end": 57.26
+    },
+    {
+      "text": "the",
+      "start": 57.26,
+      "end": 57.48
+    },
+    {
+      "text": "trade-offs.",
+      "start": 57.48,
+      "end": 57.98
+    },
+    {
+      "text": "Lay",
+      "start": 58.18,
+      "end": 58.32
+    },
+    {
+      "text": "out",
+      "start": 58.32,
+      "end": 58.44
+    },
+    {
+      "text": "decisions",
+      "start": 58.44,
+      "end": 58.74
+    },
+    {
+      "text": "with",
+      "start": 58.74,
+      "end": 59.04
+    },
+    {
+      "text": "data",
+      "start": 59.04,
+      "end": 59.32
+    },
+    {
+      "text": "and",
+      "start": 59.32,
+      "end": 59.5
+    },
+    {
+      "text": "AI.",
+      "start": 59.5,
+      "end": 60.02
+    }
+  ],
+  "warnings": []
+}

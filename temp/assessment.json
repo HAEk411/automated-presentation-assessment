@@ -1,0 +1,107 @@
+{
+  "provider": "groq:openai/gpt-oss-120b",
+  "findings": [
+    {
+      "criterion": "opening",
+      "kind": "strength",
+      "observation": "The presentation begins with a clear, attention‑grabbing statement about the factory context.",
+      "evidence": {
+        "quote": "Inside a factory, every movement matters.",
+        "segment_ids": [
+          "seg_0"
+        ],
+        "slide_numbers": []
+      },
+      "recommendation": "",
+      "confidence": "high",
+      "start": 0.0,
+      "end": 2.4199998
+    },
+    {
+      "criterion": "structure",
+      "kind": "strength",
+      "observation": "The speaker signals an organized flow by explicitly stating the first step of the process.",
+      "evidence": {
+        "quote": "First, the system observes the real factory.",
+        "segment_ids": [
+          "seg_4"
+        ],
+        "slide_numbers": []
+      },
+      "recommendation": "",
+      "confidence": "high",
+      "start": 10.88,
+      "end": 13.139999
+    },
+    {
+      "criterion": "coherence",
+      "kind": "strength",
+      "observation": "Ideas transition logically from detection to mapping, maintaining a consistent narrative.",
+      "evidence": {
+        "quote": "Computer vision detects, tracks their movement, and maps it into factory coordinates.",
+        "segment_ids": [
+          "seg_5"
+        ],
+        "slide_numbers": []
+      },
+      "recommendation": "",
+      "confidence": "high",
+      "start": 13.54,
+      "end": 17.3
+    },
+    {
+      "criterion": "explanation",
+      "kind": "strength",
+      "observation": "Technical concepts are clarified by contrasting pixel data with structured information.",
+      "evidence": {
+        "quote": "Instead of pixels, it builds structured information.",
+        "segment_ids": [
+          "seg_6"
+        ],
+        "slide_numbers": []
+      },
+      "recommendation": "",
+      "confidence": "high",
+      "start": 17.64,
+      "end": 19.8
+    },
+    {
+      "criterion": "examples_evidence",
+      "kind": "strength",
+      "observation": "A concrete scenario quantifies demand increase and shows the layout’s impact.",
+      "evidence": {
+        "quote": "30% more demand creates a bottleneck.",
+        "segment_ids": [
+          "seg_16"
+        ],
+        "slide_numbers": []
+      },
+      "recommendation": "",
+      "confidence": "high",
+      "start": 44.719997,
+      "end": 47.339996
+    },
+    {
+      "criterion": "conclusion",
+      "kind": "strength",
+      "observation": "The talk ends by summarizing the decision‑making approach using data and AI.",
+      "evidence": {
+        "quote": "Lay out decisions with data and AI.",
+        "segment_ids": [
+          "seg_22"
+        ],
+        "slide_numbers": []
+      },
+      "recommendation": "",
+      "confidence": "high",
+      "start": 57.96,
+      "end": 59.84
+    }
+  ],
+  "rejected": [],
+  "limitations": [
+    "Findings are verified only for evidence existence (IDs, quotes, slides), not for correctness of the judgment.",
+    "Quotes are matched after normalizing case and punctuation.",
+    "Timestamps come from the cited transcript segments."
+  ]
+}
