@@ -1,13 +1,14 @@
 """Streamlit UI. It collects files, calls the pipeline, and displays the Report. No analysis here."""
 import shutil
 import tempfile
+from contextlib import contextmanager
 from pathlib import Path
 
-import altair as alt
 import pandas as pd
 import streamlit as st
 
 from config import MAX_SLIDES, SUPPORTED_VIDEO_EXTENSIONS, TEMP_DIR
+from pipeline import visuals as vis
 from pipeline.assessment import AssessmentError
 from pipeline.export import (CRITERIA_ORDER, CRITERION_LABELS, finding_location,
                              report_to_markdown)
@@ -21,12 +22,23 @@ MAX_VIDEO_MB = 500   # local caps: the video and slide files never go to Groq, o
 MAX_SLIDES_MB = 50
 SKIPPED_WARNING = "Content assessment was skipped."
 
-NAV = ["📊 Summary", "🎤 Speech", "🧠 Explanation", "🖼️ Slides", "📝 Transcript", "ℹ️ Reliability"]
-SHORT_CRITERIA = {"opening": "Opening", "structure": "Structure", "coherence": "Coherence",
-                  "explanation": "Explanation", "examples_evidence": "Examples", "conclusion": "Conclusion"}
+NAV = ["Summary", "Speech", "Explanation", "Slides", "Transcript", "Reliability"]
 CONFIDENCE_COLOR = {"high": "green", "medium": "blue", "low": "gray"}
 FLAG_BADGES = {"dense_text": ("Dense text", "orange"), "small_text": ("Small text", "orange"),
                "no_extractable_text": ("No text found", "red"), "ocr_text": ("Read with OCR", "blue")}
+
+CSS = """
+<style>
+.block-container {padding-top: 2.4rem; max-width: 1500px;}
+div[data-testid="stMetricLabel"] p {text-transform: uppercase; letter-spacing: .08em;
+    font-size: .72rem !important; opacity: .72;}
+div[data-testid="stMetricValue"] {font-weight: 600;}
+.card-title {font-size: .74rem; font-weight: 600; letter-spacing: .09em; text-transform: uppercase;
+    opacity: .72; margin-bottom: .35rem;}
+.step-number {font-size: 1.6rem; font-weight: 600; opacity: .45; line-height: 1;}
+h1 {font-weight: 600 !important; letter-spacing: -.01em;}
+</style>
+"""
 
 
 # ------------------------------------------------------------------------------ helpers
@@ -46,9 +58,28 @@ def clear_results() -> None:
     st.session_state["report"] = None
 
 
-def kpi(column, label: str, value: str, caption: str = "") -> None:
+@contextmanager
+def card(title: str, subtitle: str = ""):
+    with st.container(border=True):
+        st.markdown(f'<div class="card-title">{title}</div>', unsafe_allow_html=True)
+        if subtitle:
+            st.caption(subtitle)
+        yield
+
+
+def show(chart, empty_text: str) -> None:
+    if chart is None:
+        st.caption(empty_text)
+    else:
+        st.altair_chart(chart)
+
+
+def kpi(column, label: str, value: str, caption: str = "", trend: list[float] | None = None) -> None:
     with column.container(border=True):
-        st.metric(label, value)
+        if trend and len(trend) >= 2:
+            st.metric(label, value, chart_data=trend, chart_type="area")
+        else:
+            st.metric(label, value)
         if caption:
             st.markdown(caption)
 
@@ -135,16 +166,17 @@ def analyze(video, slides, include_assessment: bool) -> None:
 
 # --------------------------------------------------------------------------- landing page
 def render_landing() -> None:
-    st.title("🎤 Presentation Skills Assessment")
+    st.title("Presentation Skills Assessment")
     st.markdown("Upload a recorded English presentation and its slides. You get feedback on how you "
                 "**deliver** it, how well you **explain** it, and how your **slides** support you, "
                 "with evidence for every point.")
 
-    steps = [("1 · Upload", "Your video and your slides (PDF or PPTX)."),
-             ("2 · Analyze", "Short talks usually take under a minute."),
-             ("3 · Review", "A dashboard of findings, each with a quote, a time and a slide.")]
-    for column, (title, text) in zip(st.columns(3), steps):
+    steps = [("01", "Upload", "Your video and your slides (PDF or PPTX)."),
+             ("02", "Analyze", "Short talks usually take under a minute."),
+             ("03", "Review", "A dashboard of findings, each with a quote, a time and a slide.")]
+    for column, (number, title, text) in zip(st.columns(3), steps):
         with column.container(border=True):
+            st.markdown(f'<div class="step-number">{number}</div>', unsafe_allow_html=True)
             st.markdown(f"**{title}**")
             st.caption(text)
 
@@ -161,12 +193,13 @@ def render_landing() -> None:
                               help="A language model judges opening, structure, coherence, explanation, "
                                    "examples and conclusion. Turn it off to get only delivery, slide and "
                                    "alignment results, which are calculated by code.")
-        if st.button("Analyze presentation", type="primary", disabled=not (video and slides)):
+        if st.button("Analyze presentation", type="primary", icon=":material/play_arrow:",
+                     disabled=not (video and slides)):
             analyze(video, slides, include)
 
     with st.expander("What leaves my computer, and what are the limits?"):
         st.markdown(
-            f"- Your **video stays on your computer**. Only its **audio** is sent to Groq to be "
+            "- Your **video stays on your computer**. Only its **audio** is sent to Groq to be "
             "transcribed, and the **transcript and slide text** are sent to Groq for the content "
             "assessment.\n"
             "- Uploaded files are deleted after processing; the audio is deleted as soon as it is "
@@ -197,11 +230,12 @@ def render_header(r: Report) -> None:
         assessed = f"assessed by {r.provider}" if r.provider else "content assessment off"
         st.caption(f"{r.source_video} · {fmt_time(r.duration_seconds)} · "
                    f"{len(r.deck.slides)} slides · {assessed}")
-    md_col.download_button("⬇ Report (.md)", report_to_markdown(r), file_name="presentation_report.md",
-                           mime="text/markdown")
-    json_col.download_button("⬇ Data (.json)", r.model_dump_json(indent=2),
-                             file_name="presentation_report.json", mime="application/json")
-    if new_col.button("＋ New analysis"):
+    md_col.download_button("Report (.md)", report_to_markdown(r), file_name="presentation_report.md",
+                           mime="text/markdown", icon=":material/download:")
+    json_col.download_button("Data (.json)", r.model_dump_json(indent=2),
+                             file_name="presentation_report.json", mime="application/json",
+                             icon=":material/download:")
+    if new_col.button("New analysis", icon=":material/add:"):
         clear_results()
         st.rerun()
 
@@ -217,7 +251,7 @@ def finding_card(f: ReportFinding, show_criterion: bool = True) -> None:
         if f.evidence.quote:
             st.caption(f"“{safe(f.evidence.quote)}”")
         if f.recommendation:
-            st.info(safe(f.recommendation), icon="💡")
+            st.info(safe(f.recommendation), icon=":material/lightbulb:")
         if f.confidence_note:
             st.caption(f.confidence_note)
 
@@ -230,21 +264,33 @@ def render_summary(r: Report) -> None:
         st.info("The content assessment is not part of this report, so the dashboard shows delivery, "
                 "slide and alignment results only.")
 
-    columns = st.columns(5)
     m = r.metrics
+    columns = st.columns(5)
     kpi(columns[0], "Speaking pace", f"{m.wpm:.0f} WPM" if m else "n/a",
-        pace_badge(m.wpm) if m else "")
+        pace_badge(m.wpm) if m else "", [w.wpm for w in m.window_wpm] if m else None)
     kpi(columns[1], "Filler words", str(len(m.fillers)) if m else "n/a",
-        f":gray[{m.fillers_per_minute}/min]" if m and m.fillers else ":gray[none detected]" if m else "")
+        f":gray[{m.fillers_per_minute} per minute]" if m and m.fillers else ":gray[none detected]" if m else "")
     kpi(columns[2], "Long pauses", str(len(m.pauses)) if m else "n/a",
         f":gray[{m.mid_phrase_pause_count} mid-phrase]" if m else "")
     flagged = count_flagged(r, "dense_text", "small_text")
     kpi(columns[3], "Slides flagged", f"{flagged} of {len(r.deck.slides)}",
         badge("Check slides", "orange") if flagged else badge("None flagged", "green"))
     strengths = sum(1 for f in r.findings if f.kind == "strength")
-    improvements = len(r.findings) - strengths
-    kpi(columns[4], "Content findings", f"{strengths} + {improvements}" if r.provider else "off",
-        ":gray[strengths + improvements]" if r.provider else "")
+    kpi(columns[4], "Content findings", f"{strengths} / {len(r.findings) - strengths}" if r.provider else "off",
+        ":gray[strengths / improvements]" if r.provider else "")
+
+    first, second, third = st.columns(3)
+    with first, card("Pace vs typical range"):
+        if m:
+            st.altair_chart(vis.pace_bullet(m.wpm))
+            low, high = WPM_REFERENCE_RANGE
+            st.caption(f"Green band: {low}-{high} words per minute, a rule of thumb.")
+        else:
+            st.caption("Pace is unavailable for this recording.")
+    with second, card("Findings by criterion"):
+        show(vis.findings_by_criterion(r), "No content findings in this report.")
+    with third, card("Slide health", "Each slide counted once, by its main flag."):
+        show(vis.slide_health_donut(r), "No slides.")
 
     left, right = st.columns(2)
     with left:
@@ -263,34 +309,6 @@ def render_summary(r: Report) -> None:
         else:
             st.caption("No improvements identified with supporting evidence." if r.provider
                        else "Not available without the content assessment.")
-    st.caption("Open the other sections above for the details behind each number.")
-
-
-def pace_chart(r: Report) -> alt.Chart:
-    low, high = WPM_REFERENCE_RANGE
-    windows = r.metrics.window_wpm
-    top = max(high, max(w.wpm for w in windows)) * 1.15
-    scale = alt.Scale(domain=[0, top])
-    df = pd.DataFrame({"Window": [f"{fmt_time(w.start)}-{fmt_time(w.end)}" for w in windows],
-                       "Words per minute": [w.wpm for w in windows]})
-    bars = alt.Chart(df).mark_bar().encode(
-        x=alt.X("Window:N", sort=None, title=None),
-        y=alt.Y("Words per minute:Q", scale=scale), tooltip=["Window", "Words per minute"])
-    band = alt.Chart(pd.DataFrame({"low": [low], "high": [high]})).mark_rect(
-        opacity=0.12, color="#2e9e5b").encode(y=alt.Y("low:Q", scale=scale), y2="high:Q")
-    return band + bars
-
-
-def events_chart(r: Report) -> alt.Chart | None:
-    rows = [{"Type": "Pause (natural)" if p.after_punctuation else "Pause (mid-phrase)",
-             "start": p.start, "end": p.end} for p in r.metrics.pauses]
-    rows += [{"Type": "Filler word", "start": f.start, "end": f.start + 0.5} for f in r.metrics.fillers]
-    if not rows:
-        return None
-    return alt.Chart(pd.DataFrame(rows)).mark_bar(height=18).encode(
-        x=alt.X("start:Q", title="Seconds", scale=alt.Scale(domain=[0, max(r.duration_seconds, 1)])),
-        x2="end:Q", y=alt.Y("Type:N", title=None), color=alt.Color("Type:N", legend=None),
-        tooltip=["Type", "start", "end"])
 
 
 def render_speech(r: Report) -> None:
@@ -299,23 +317,23 @@ def render_speech(r: Report) -> None:
         st.info("Delivery metrics are unavailable for this recording.")
         return
     columns = st.columns(4)
-    kpi(columns[0], "Speaking pace", f"{m.wpm:.0f} WPM", pace_badge(m.wpm))
+    kpi(columns[0], "Speaking pace", f"{m.wpm:.0f} WPM", pace_badge(m.wpm), [w.wpm for w in m.window_wpm])
     kpi(columns[1], "Filler words", str(len(m.fillers)), f":gray[{m.fillers_per_minute} per minute]")
     kpi(columns[2], "Long pauses", str(len(m.pauses)), f":gray[{m.mid_phrase_pause_count} mid-phrase]")
-    kpi(columns[3], "Longest pause", f"{m.longest_pause_seconds:.1f} s", f":gray[{m.total_pause_seconds:.1f} s in total]")
+    kpi(columns[3], "Longest pause", f"{m.longest_pause_seconds:.1f} s",
+        f":gray[{m.total_pause_seconds:.1f} s in total]")
 
-    if m.window_wpm:
-        st.subheader("Pace over time")
-        st.altair_chart(pace_chart(r))
-        low, high = WPM_REFERENCE_RANGE
-        st.caption(f"Bars show words per minute in 30-second windows. The green band marks {low}-{high}, "
-                   "a rule-of-thumb range, not a standard.")
-    chart = events_chart(r)
-    if chart is not None:
-        st.subheader("Pauses and filler words")
-        st.altair_chart(chart)
-    else:
-        st.caption("No long pauses or filler words were detected.")
+    left, right = st.columns([3, 2])
+    with left, card("Pace over time", "Words per minute in 30-second windows; the green band is 120-170."):
+        show(vis.pace_over_time(r), "Too short for a pace trend.")
+    with right, card("Pause lengths", "Pauses of 0.7 seconds or longer."):
+        show(vis.pause_histogram(r), "No long pauses detected.")
+
+    left, right = st.columns([3, 2])
+    with left, card("Pauses and filler words over time"):
+        show(vis.events_timeline(r), "No long pauses or filler words were detected.")
+    with right, card("Filler words by type"):
+        show(vis.fillers_by_word(r), "None detected. Speech recognition often omits “um” and “uh”.")
 
     st.subheader("What the numbers mean")
     for note in r.delivery_notes:
@@ -328,7 +346,7 @@ def render_speech(r: Report) -> None:
             st.dataframe(pd.DataFrame([{"Time": fmt_time(f.start), "Word": f.text, "Segment": f.segment_id}
                                        for f in m.fillers]), hide_index=True)
         else:
-            st.caption("None detected. Speech recognition often omits “um” and “uh”.")
+            st.caption("None detected.")
     with st.expander("Every long pause"):
         if m.pauses:
             st.dataframe(pd.DataFrame([{"Time": f"{fmt_time(p.start)}-{fmt_time(p.end)}",
@@ -342,12 +360,12 @@ def render_speech(r: Report) -> None:
 def criterion_status(r: Report, criterion: str) -> str:
     kinds = {f.kind for f in r.findings if f.criterion == criterion}
     if "improvement" in kinds:
-        return ":orange[⚠ Improve]"
+        return badge("Improve", "orange")
     if "strength" in kinds:
-        return ":green[✓ Strong]"
+        return badge("Strong", "green")
     if any(f.criterion == criterion for f in r.not_assessed):
-        return ":gray[– Not assessed]"
-    return ":gray[—]"
+        return badge("Not assessed", "gray")
+    return badge("No finding", "gray")
 
 
 def render_explanation(r: Report) -> None:
@@ -359,7 +377,8 @@ def render_explanation(r: Report) -> None:
                "judgments themselves are the model's opinion.")
     for column, criterion in zip(st.columns(6), CRITERIA_ORDER):
         with column.container(border=True):
-            st.caption(SHORT_CRITERIA[criterion])
+            st.markdown(f'<div class="card-title">{vis.SHORT_CRITERIA[criterion]}</div>',
+                        unsafe_allow_html=True)
             st.markdown(criterion_status(r, criterion))
     for criterion in CRITERIA_ORDER:
         items = [f for f in r.findings if f.criterion == criterion]
@@ -392,8 +411,7 @@ def render_alignment(r: Report) -> None:
     a = r.alignment
     if not a:
         return
-    with st.container(border=True):
-        st.markdown(f"**Speech vs slides** {badge('experimental', 'violet')}")
+    with card("Speech vs slides  (experimental)"):
         st.markdown(alignment_message(r))
         columns = st.columns(3)
         columns[0].metric("Speech matched to a slide", f"{a.matched_segment_ratio:.0%}")
@@ -401,18 +419,10 @@ def render_alignment(r: Report) -> None:
                           f"{a.reading_ratio:.0%}" if a.reading_ratio is not None else "n/a")
         columns[2].metric("Slide order consistency",
                           f"{a.order_consistency:.0%}" if a.order_consistency is not None else "n/a")
-        times = {s.id: s.start for s in r.transcript.segments}
-        matched = [{"Time (s)": times[x.segment_id], "Slide": x.slide_number}
-                   for x in a.segments if x.slide_number is not None]
-        if matched:
-            st.caption("Which slide your speech relates to, over time:")
-            st.altair_chart(alt.Chart(pd.DataFrame(matched)).mark_line(point=True).encode(
-                x=alt.X("Time (s):Q"),
-                y=alt.Y("Slide:Q", scale=alt.Scale(domain=[0, len(r.deck.slides) + 1]),
-                        axis=alt.Axis(tickMinStep=1)),
-                tooltip=["Time (s)", "Slide"]))
+        show(vis.slide_timeline(r), "No part of the speech was matched to a slide.")
         st.caption("Slides never matched: " + (", ".join(map(str, a.unmatched_slides)) or "none"))
         if st.toggle("Show details for each segment", key="alignment_details"):
+            times = {s.id: s.start for s in r.transcript.segments}
             st.dataframe(pd.DataFrame([{
                 "Time": fmt_time(times.get(x.segment_id)), "Segment": x.segment_id,
                 "Slide": x.slide_number if x.slide_number is not None else "-",
@@ -428,7 +438,15 @@ def render_slides(r: Report) -> None:
     kpi(columns[2], "Small text", str(count_flagged(r, "small_text")), ":gray[body font under 14 pt]")
     kpi(columns[3], "Image-only", str(count_flagged(r, "ocr_text", "no_extractable_text")),
         ":gray[read with OCR or no text]")
-    st.caption("Flags are screening signals. A table or a labelled diagram can look “dense” without being "
+
+    first, second, third = st.columns(3)
+    with first, card("Slide health"):
+        show(vis.slide_health_donut(r), "No slides.")
+    with second, card("Words per slide", "Dashed line: 80 words."):
+        show(vis.words_per_slide(r), "No slides.")
+    with third, card("Body font per slide", "Dashed line: 14 pt. Not measured for OCR slides."):
+        show(vis.font_per_slide(r), "Font sizes were not measured for this deck.")
+    st.caption("Flags are screening signals. A table or a labelled diagram can look dense without being "
                "hard to read, so check the slide before changing it.")
     render_alignment(r)
 
@@ -449,15 +467,15 @@ def render_slides(r: Report) -> None:
 
 
 def render_transcript(r: Report) -> None:
-    st.caption("Automatic transcription, so it can contain errors. 📌 marks a sentence used as evidence "
-               "in a finding.")
+    st.caption("Automatic transcription, so it can contain errors. A blue dot marks a sentence used as "
+               "evidence in a finding.")
     query = st.text_input("Search the transcript", placeholder="Type a word or phrase")
     cited = {sid for f in r.findings + r.not_assessed for sid in f.evidence.segment_ids}
     shown = [s for s in r.transcript.segments if query.lower() in s.text.lower()]
     st.caption(f"Showing {len(shown)} of {len(r.transcript.segments)} segments")
     for s in shown:
-        pin = "📌 " if s.id in cited else ""
-        st.markdown(f"`{fmt_time(s.start)}` {pin}{safe(s.text)}")
+        dot = ":blue[●] " if s.id in cited else ""
+        st.markdown(f"`{fmt_time(s.start)}` {dot}{safe(s.text)}")
 
 
 def render_reliability(r: Report) -> None:
@@ -491,8 +509,9 @@ def render_dashboard(r: Report) -> None:
 
 
 def main() -> None:
-    st.set_page_config(page_title="Presentation Skills Assessment", page_icon="🎤", layout="wide",
-                       initial_sidebar_state="collapsed")
+    st.set_page_config(page_title="Presentation Skills Assessment", page_icon=":material/analytics:",
+                       layout="wide", initial_sidebar_state="collapsed")
+    st.markdown(CSS, unsafe_allow_html=True)
     report = st.session_state.get("report")
     if report is None:
         render_landing()

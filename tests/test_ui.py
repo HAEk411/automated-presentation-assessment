@@ -20,7 +20,7 @@ from schemas.report import Report
 from schemas.speech import Segment, Transcript, Word
 
 APP = str(Path(__file__).resolve().parent.parent / "app.py")
-NAV = ["📊 Summary", "🎤 Speech", "🧠 Explanation", "🖼️ Slides", "📝 Transcript", "ℹ️ Reliability"]
+NAV = ["Summary", "Speech", "Explanation", "Slides", "Transcript", "Reliability"]
 work = Path(tempfile.mkdtemp(prefix="ui_"))
 
 
@@ -82,11 +82,12 @@ assert not any("Mock" in str(e.value) for e in at.markdown), "mock mode must not
 at.session_state["report"] = report
 at.run()
 assert not at.exception, [e.value for e in at.exception]
-assert at.segmented_control[0].options == ["Summary", "Speech", "Explanation", "Slides", "Transcript", "Reliability"]
+assert at.segmented_control[0].options == NAV
 text = page_text(at)
 assert "Speaking pace" in text and "Slides flagged" in text and "What went well" in text
 assert "Add a sentence linking each point to the next." in "\n".join(e.value for e in at.info)
 
+assert "Slide health" in text and "Findings by criterion" in text and "Pace vs typical range" in text
 expected = {NAV[1]: ["Pace over time", "Filler words", "What the numbers mean"],
             NAV[2]: ["Opening", "Structure", "Lowered to low"],   # the calibration note is displayed
             NAV[3]: ["Speech vs slides", "Slide by slide", "Dense text"],
@@ -104,10 +105,26 @@ assert at.text_input[0].label == "Search the transcript"
 at.text_input[0].set_value("bottleneck").run()
 assert not at.exception
 assert "Showing 2 of 4 segments" in page_text(at)
-assert any("📌" in e.value for e in at.markdown), "cited segments are marked"
+assert any("●" in e.value for e in at.markdown), "cited segments are marked"
 
 at.segmented_control[0].set_value(None).run()                       # deselecting falls back to Summary
 assert not at.exception and "What went well" in page_text(at)
+
+# ---- 2b. the richer sample (fillers, pauses, matched slides): every section and chart renders ----
+from tests.sample_data import build_sample_report
+rich, _ = build_sample_report(work / "rich")
+at = AppTest.from_file(APP, default_timeout=60); at.session_state["report"] = rich; at.run()
+assert not at.exception, [e.value for e in at.exception]
+charts_seen = {}
+for section in NAV:
+    at.segmented_control[0].set_value(section).run()
+    assert not at.exception, (section, [e.value for e in at.exception])
+    charts_seen[section] = len(at.get("vega_lite_chart"))
+assert charts_seen["Summary"] == 3 and charts_seen["Speech"] == 4, charts_seen
+assert charts_seen["Slides"] == 4 and charts_seen["Explanation"] == 0, charts_seen   # donut, words, font, gantt
+at.segmented_control[0].set_value("Slides").run()
+at.toggle[0].set_value(True).run()                                    # per-segment alignment table
+assert not at.exception
 
 # ---- 3. a report with the assessment off, and one with no metrics ----------------------------------
 off = run_analysis(transcript, deck, None, source_video="talk.mp4", source_slides="deck.pdf")

@@ -8,4 +8,9 @@ gatherUsageStats = false
 toolbarMode = "minimal"
 
 [theme]
-primaryColor = "#2563EB"
+base = "dark"
+primaryColor = "#60A5FA"
+backgroundColor = "#0B0F17"
+secondaryBackgroundColor = "#131A26"
+textColor = "#E6EAF2"
+font = "sans serif"
