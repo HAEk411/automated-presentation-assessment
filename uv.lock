@@ -796,8 +796,11 @@ name = "presentation-assessment"
 version = "0.1.0"
 source = { editable = "." }
 dependencies = [
+    { name = "altair" },
     { name = "groq" },
     { name = "onnxruntime" },
+    { name = "pandas" },
+    { name = "pydantic" },
     { name = "pymupdf" },
     { name = "python-dotenv" },
     { name = "python-pptx" },
@@ -807,8 +810,11 @@ dependencies = [
 
 [package.metadata]
 requires-dist = [
+    { name = "altair" },
     { name = "groq", specifier = ">=1.7.0" },
     { name = "onnxruntime", specifier = ">=1.32.0" },
+    { name = "pandas" },
+    { name = "pydantic" },
     { name = "pymupdf", specifier = ">=2.1" },
     { name = "python-dotenv", specifier = ">=1.2.4" },
     { name = "python-pptx", specifier = ">=1.0.2" },
